@@ -1,0 +1,8 @@
+[package]
+name = "rust-wallet-recovery-diagnostics"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+alloy-primitives = "1.7.1"
+bitcoin = "0.32.102"
